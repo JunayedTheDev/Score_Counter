@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <div class="calculator container mt-5 rounded-3 p-5">
+    <h1>Grade Calculator</h1>
+    <div>
+      <div>
+        <h2>Grade:<span id="grade"></span></h2>
+      </div>
+    </div>
+    <div>
+      <form>
+        <label class="form-label" for="mark">Mark(s)</label>
+        <input class="form-control" type="number" id="mark" min="0" max="100" placeholder="Enter your mark(s)">
+      </form>
+    </div>
+    <div class="d-flex justify-content-center mt-4">
+      <button class="btn btn-danger" id="Calculate" type="button">Calculate</button>
+    </div>
+  </div>
+  <script src="JS/script.js"></script>
+</body>
